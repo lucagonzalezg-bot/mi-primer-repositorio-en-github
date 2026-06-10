@@ -10,3 +10,8 @@ Este es mi primer proyecto en GitHub.
 ## Autor
 - Nombre: Lucas Gonzalez
 - Carrera: Ingeniería en Informática (por ahora)
+
+## Tecnologías usadas
+- Git
+- GitHub
+- Visual Studio Code
